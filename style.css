@@ -6,7 +6,8 @@
   src: url(./fonts/kibernetyk-mono-latin-400-normal.woff2) format('woff2'), url(./fonts/kibernetyk-mono-latin-400-normal.woff) format('woff');
 }
 
-body{background:#000; color:#fff; font-family:'Kibernetyk Mono'; margin:0; padding:1rem}
+body{min-height: 100vh; background:#000; color:#fff; font-family:'Kibernetyk Mono'; margin:0; padding:1rem}
+html {min-height: 100vh; background: #000;}
 a{color:#fff}
 img{max-width:100%; height:auto; display:block; margin:1rem 0}
 h1,h2,h3{margin:1rem 0}
